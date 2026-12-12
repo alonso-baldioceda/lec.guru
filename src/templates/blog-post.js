@@ -17,6 +17,17 @@ import { formatAuthorName } from "./../shared/utils.js";
 // Styles
 const StyledBlogPost = styled.div``;
 
+const PostContent = styled.div`
+  figure,
+  img {
+    max-width: 100%;
+  }
+
+  img {
+    height: auto;
+  }
+`;
+
 const BlogPost = ({ data }) => {
   const { wpPost } = data || {};
   const { title, content, date, featuredImage, author, categories } =
@@ -79,7 +90,7 @@ const BlogPost = ({ data }) => {
                 </div>
               </Col>
               <Col md={7}>
-                <div dangerouslySetInnerHTML={{ __html: content }} />
+                <PostContent dangerouslySetInnerHTML={{ __html: content }} />
               </Col>
               <Col md={4}>
                 <div className="mb-5">

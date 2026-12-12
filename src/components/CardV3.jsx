@@ -32,7 +32,7 @@ const CardV3 = ({ author, date, image, title }) => {
   return (
     <StyledCardV3 className={classnames(`m-2 ${prefix}-card-v3`)}>
       <Card className="border-radius-1">
-        <Card.Img width="100%" src={image} alt={title} />
+        {image && <Card.Img width="100%" src={image} alt={title} />}
         <Card.Body className="m-2">
           <Card.Title tag="h6" className="font-bold">
             {trimmedTitle}...

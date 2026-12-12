@@ -84,8 +84,8 @@ const BlockLatestSlider = () => {
       <Slider settings={blogSliderSettings}>
         {data.allWpPost.nodes.map((node) => {
           const image =
-            node.featuredImage.node.localFile.childImageSharp.gatsbyImageData
-              .images.fallback.src;
+            node.featuredImage?.node?.localFile?.childImageSharp?.gatsbyImageData
+              ?.images?.fallback?.src;
           const author = formatAuthorName(node.author);
 
           return (
